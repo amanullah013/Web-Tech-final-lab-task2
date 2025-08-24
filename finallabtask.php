@@ -6,7 +6,7 @@ class BankAccount {
     private $accountHolderName;
     private $balance;
     private $accountType;
-    private $transactionHis
+    private $transactionHistory;
     public function __construct($accountNumber, $accountHolderName, $initialBalance, $accountType) {
         $this->accountNumber = $accountNumber;
         $this->accountHolderName = $accountHolderName;
